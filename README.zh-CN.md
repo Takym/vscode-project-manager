@@ -7,7 +7,7 @@
   <a title="了解更多 Project Manager 信息" href="https://github.com/alefragnani/vscode-project-manager"><img src="https://raw.githubusercontent.com/alefragnani/vscode-project-manager/master/images/vscode-project-manager-logo-readme.png" alt="Project Manager Logo" width="70%" /></a>
 </p>
 
-[English](README.md) | 简体中文
+[English](README.md) | 简体中文 | [日本語](README.ja.md)
 
 # Project Manager 13.1 更新内容
 
@@ -75,7 +75,7 @@
 ![Save](docs/images/project-manager-save.png)
 
 > 扩展会_自动_为你建议一个名称 :)
- 
+
 ### Edit Projects
 
 为了更方便地自定义项目列表，你可以直接在 **Code** 中编辑 `projects.json` 文件。只需执行 `Project Manager: Edit Projects`，扩展就会打开 `projects.json` 文件。就这么简单：
@@ -214,25 +214,25 @@ _It just works_
 
 * 是否在列出项目时识别_无效路径_（默认 `true`）
 
-```json 
+```json
   "projectManager.checkInvalidPathsBeforeListing": false
 ```
 
 * 是否在 `baseFolders` 上支持符号链接（默认 `false`）
 
-```json 
+```json
   "projectManager.supportSymlinksOnBaseFolders": true
 ```
 
 * 当检测到同名项目时，是否显示父目录信息（默认 `false`）
 
-```json 
+```json
   "projectManager.showParentFolderInfoOnDuplicates": true
 ```
 
 * 通过完整路径筛选项目（默认 `false`）
 
-```json 
+```json
   "projectManager.filterOnFullPath": true
 ```
 
@@ -259,9 +259,9 @@ _It just works_
 
 ```json
   "projectManager.git.ignoredFolders": [
-    "node_modules", 
-    "out", 
-    "typings", 
+    "node_modules",
+    "out",
+    "typings",
     "test",
     "fork*"
   ],
@@ -282,25 +282,25 @@ _It just works_
 
 * 是否忽略位于其他项目内部的项目（默认 `false`）
 
-```json 
+```json
   "projectManager.ignoreProjectsWithinProjects": true
 ```
 
 * 缓存自动检测的项目（默认 `true`）
 
-```json 
+```json
   "projectManager.cacheProjectsBetweenSessions": false
 ```
 
 * 在状态栏显示项目名称（默认 `true`）
 
-```json 
+```json
   "projectManager.showProjectNameInStatusBar": true
 ```
 
 * 点击状态栏时在_新窗口_打开项目（默认 `false`）
 
-```json 
+```json
   "projectManager.openInNewWindowWhenClickingInStatusBar": true
 ```
 
@@ -311,7 +311,7 @@ _It just works_
   * `onlyUsingSideBar`: 仅通过侧边栏调用时在当前窗口打开
   * `never`: 与当前行为一致，Open in New Window 命令始终在新窗口打开
 
-```json 
+```json
   "projectManager.openInCurrentWindowIfEmpty": "always"
 ```
 
@@ -319,7 +319,7 @@ _It just works_
 
 ```json
   "projectManager.tags": [
-    "Personal", 
+    "Personal",
     "Work",
     "VS Code",
     "Learning"
@@ -342,7 +342,7 @@ _It just works_
 * 选择用于在 Side Bar 高亮当前项目的前景色
 ```json
   "workbench.colorCustomizations": {
-    "projectManager.sideBar.currentProjectHighlightForeground": "#e13015"  
+    "projectManager.sideBar.currentProjectHighlightForeground": "#e13015"
   }
 ```
 

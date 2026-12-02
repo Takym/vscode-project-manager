@@ -7,7 +7,7 @@
   <a title="Learn more about Project Manager" href="https://github.com/alefragnani/vscode-project-manager"><img src="https://raw.githubusercontent.com/alefragnani/vscode-project-manager/master/images/vscode-project-manager-logo-readme.png" alt="Project Manager Logo" width="70%" /></a>
 </p>
 
-English | [简体中文](README.zh-CN.md)
+English | [简体中文](README.zh-CN.md) | [日本語](README.ja.md)
 
 # What's new in Project Manager 13.2
 
@@ -45,7 +45,7 @@ English | [简体中文](README.zh-CN.md)
 
 # Project Manager
 
-It helps you to easily access your **projects**, no matter where they are located. _Don't miss those important projects anymore_. 
+It helps you to easily access your **projects**, no matter where they are located. _Don't miss those important projects anymore_.
 
 You can define your own **Projects** (also called **Favorites**), or choose for auto-detect **Git**, **Mercurial** or **SVN** repositories, **VSCode** folders, or **any** other folder.
 
@@ -73,12 +73,12 @@ Here are some of the features that **Project Manager** provides:
 
 ### Save Project
 
-You can save the current folder/workspace as a **Project** at any time. You just need to type its name. 
+You can save the current folder/workspace as a **Project** at any time. You just need to type its name.
 
 ![Save](docs/images/project-manager-save.png)
 
 > It suggests a name to you _automatically_ :)
- 
+
 ### Edit Projects
 
 For easier customization of your project list, you can edit the `projects.json` file, directly inside **Code**. Just execute `Project Manager: Edit Projects` and the `projects.json` file is opened. Simple as this:
@@ -121,7 +121,7 @@ For easier customization of your project list, you can edit the `projects.json` 
 
 ![Corrupted](docs/images/project-manager-edit-corrupted-projectsJson.png)
 
-## Access 
+## Access
 
 ### List Projects to Open
 
@@ -133,7 +133,7 @@ Just like **List Projects** but always opening in **New Window**.
 
 ## Keyboard Focused Users
 
-If you are a keyboard focused user and uses _Vim like_ keyboard navigation, you can navigate thru the project list with your own keybindings. 
+If you are a keyboard focused user and uses _Vim like_ keyboard navigation, you can navigate thru the project list with your own keybindings.
 
 Just use the `when` clause `"inProjectManagerList"`, like:
 
@@ -174,7 +174,7 @@ _It just works_
 
 ### But what if I do most of my work on Remotes
 
-If you normally connect to remotes (like SSH/WSL) and would like to save Favorite projects on that remote, or to be able to auto-detect repos located on that remote, you must activate/install the extension to work on remotes. 
+If you normally connect to remotes (like SSH/WSL) and would like to save Favorite projects on that remote, or to be able to auto-detect repos located on that remote, you must activate/install the extension to work on remotes.
 
 You just have to add the lines below on your `User Settings`.
 
@@ -217,25 +217,25 @@ You can choose how your projects are sorted
 
 * Should identify _invalid paths_ on project list? (`true` by default)
 
-```json 
+```json
     "projectManager.checkInvalidPathsBeforeListing": false
 ```
 
 * Should support symlinks on `baseFolders`? (`false` by default)
 
-```json 
+```json
     "projectManager.supportSymlinksOnBaseFolders": true
 ```
 
 * Should show the parent folder info when projects with same name are detected? (`false` by default)
 
-```json 
+```json
     "projectManager.showParentFolderInfoOnDuplicates": true
 ```
 
 * Filter Projects Through Full Path (`false` by default)
 
-```json 
+```json
     "projectManager.filterOnFullPath": true
 ```
 
@@ -262,9 +262,9 @@ If you intend to _share_ projects between  **Stable** and **Insider** installati
 
 ```json
     "projectManager.git.ignoredFolders": [
-        "node_modules", 
-        "out", 
-        "typings", 
+        "node_modules",
+        "out",
+        "typings",
         "test",
         "fork*"
     ],
@@ -285,25 +285,25 @@ If you intend to _share_ projects between  **Stable** and **Insider** installati
 
 * Should ignore projects found inside other projects? (`false` by default)
 
-```json 
+```json
     "projectManager.ignoreProjectsWithinProjects": true
 ```
 
 * Cache automatically detected projects (`true` by default)
 
-```json 
+```json
     "projectManager.cacheProjectsBetweenSessions": false
 ```
 
 * Display the Project Name in Status Bar (`true` by default)
 
-```json 
+```json
     "projectManager.showProjectNameInStatusBar": true
 ```
 
 * Open projects in _New Window_ when clicking in status bar (`false` by default)
 
-```json 
+```json
     "projectManager.openInNewWindowWhenClickingInStatusBar": true
 ```
 
@@ -314,7 +314,7 @@ If you intend to _share_ projects between  **Stable** and **Insider** installati
   * `onlyUsingSideBar`: Only open in the current window if you use the Side Bar
   * `never`: Works as today. The Open in New Window command will always open in New Window
 
-```json 
+```json
     "projectManager.openInCurrentWindowIfEmpty": "always"
 ```
 
@@ -322,7 +322,7 @@ If you intend to _share_ projects between  **Stable** and **Insider** installati
 
 ```json
     "projectManager.tags": [
-        "Personal", 
+        "Personal",
         "Work",
         "VS Code",
         "Learning"
@@ -358,27 +358,27 @@ Supported values:
 * Choose the foreground color to highlight the current project in the Side Bar
 ```json
     "workbench.colorCustomizations": {
-      "projectManager.sideBar.currentProjectHighlightForeground": "#e13015"  
+      "projectManager.sideBar.currentProjectHighlightForeground": "#e13015"
     }
 ```
 
 ## Side Bar
 
-The **Project Manager** extension has its own **Side Bar**, with a variety of commands to improve your productivity. 
+The **Project Manager** extension has its own **Side Bar**, with a variety of commands to improve your productivity.
 
 ![Side Bar](docs/images/vscode-project-manager-side-bar.png)
 
 ### Project Tags - View and Filter
 
-Starting in v12.3, you can now organize your Projects with **Tags**. 
+Starting in v12.3, you can now organize your Projects with **Tags**.
 
-You can define your custom tags (via `projectManager.tags` setting), define multiple **tags** for each project, and filter the projects based on their **tags**. 
+You can define your custom tags (via `projectManager.tags` setting), define multiple **tags** for each project, and filter the projects based on their **tags**.
 
 ![Side Bar](docs/images/vscode-project-manager-side-bar-tags.gif)
 
 ## Extension API
 
-If you are an extension developer and would like to interact with the **Project Manager** extension, you can use its public API. 
+If you are an extension developer and would like to interact with the **Project Manager** extension, you can use its public API.
 
 First, you must add an `extensionDependencies` entry in your `package.json` file:
 
