@@ -75,7 +75,7 @@
 
 名前を入力するだけで、現在のフォルダ・ワークスペースを**プロジェクト**として保存する事ができます。
 
-![Save](docs/images/project-manager-save.png)
+![保存画面](docs/images/project-manager-save.png)
 
 > <i>自動的に</i>名前を提案してくれます(*^^)v
 
@@ -119,7 +119,7 @@
 
 > JSON ファイルは正しく記述してください。そうでなければ、**Project Manager** は設定ファイルを開く事ができず、次の様なエラーメッセージを表示します。その場合は「Open File」または「ファイルを開く」ボタンを押して修正してください。
 
-![Corrupted](docs/images/project-manager-edit-corrupted-projectsJson.png)
+![エラー画面](docs/images/project-manager-edit-corrupted-projectsJson.png)
 
 ## アクセス
 
@@ -190,18 +190,18 @@ _動作します。_
 
 ## 利用可能な設定
 
-You can choose how your projects are sorted
+プロジェクトがどの様に並び替えられるか設定する事ができます。
 
-* `Saved`: The order that you saved the projects
-* `Name`: The name that you typed for the project
-* `Path`: The full path of the project
-* `Recent`: The recently used projects
+* `Saved`: 保存した順序で並び替えます。
+* `Name`: プロジェクトの名前で並び替えます。
+* `Path`: プロジェクトの絶対パスで並び替えます。
+* `Recent`: 最後の利用日時で並び替えます。
 
 ```json
     "projectManager.sortList": "Name"
 ```
 
-![List](docs/images/project-manager-list-sort-by-name.png)
+![プロジェクト一覧](docs/images/project-manager-list-sort-by-name.png)
 
 * Choose if the project list must be grouped by its _kind_ (**Favorites**, **Git**, **Mercurial**, **SVN** and **VS Code**).
 
