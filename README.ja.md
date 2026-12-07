@@ -203,31 +203,31 @@ _動作します。_
 
 ![プロジェクト一覧](docs/images/project-manager-list-sort-by-name.png)
 
-* Choose if the project list must be grouped by its _kind_ (**Favorites**, **Git**, **Mercurial**, **SVN** and **VS Code**).
+* プロジェクト一覧を<i>種類別</i>（**お気に入り**、**Git**、**Mercurial**、**SVN**、及び**VS Code**）にグループ化するかどうか選択します。
 
 ```json
     "projectManager.groupList": true
 ```
 
-* Should the current project be removed from the list? (`false` by default)
+* 現在のプロジェクトをプロジェクト一覧から除去（非表示）しますか？（既定では `false`）
 
 ```json
     "projectManager.removeCurrentProjectFromList": true
 ```
 
-* Should identify _invalid paths_ on project list? (`true` by default)
+* プロジェクト一覧で<i>無効なパス</o>を識別しますか？（既定では `true`）
 
 ```json
     "projectManager.checkInvalidPathsBeforeListing": false
 ```
 
-* Should support symlinks on `baseFolders`? (`false` by default)
+* `baseFolders` でシンボリックリンクをサポートしますか？（既定では `false`）
 
 ```json
     "projectManager.supportSymlinksOnBaseFolders": true
 ```
 
-* Should show the parent folder info when projects with same name are detected? (`false` by default)
+* 同名のプロジェクトがある場合に、親ディレクトリ情報を表示しますか？（既定では `false`）
 
 ```json
     "projectManager.showParentFolderInfoOnDuplicates": true
